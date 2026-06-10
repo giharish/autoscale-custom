@@ -1,0 +1,8 @@
+flowchart LR
+    A["Apache HTTPD instance"] --> B["mod_status /server-status?auto"]
+    B --> C["Metric collector script"]
+    C --> D["OCI Monitoring custom metric namespace"]
+    D --> E["Scale-out / scale-in alarms"]
+    E --> F["OCI Notifications"]
+    F --> G["OCI Function"]
+    G --> H["OCI Instance Pool"]
